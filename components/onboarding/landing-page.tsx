@@ -27,7 +27,7 @@ export default function LandingPage() {
           </motion.div>
 
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-foreground mb-6 text-balance leading-tight">
-            One link too
+            One link to
             <span className="block text-transparent bg-gradient-to-r from-purple-600 via-purple-500 to-pink-500 bg-clip-text">
               rule them all
             </span>
