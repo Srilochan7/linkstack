@@ -35,6 +35,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
+      <head>
+        <script
+          src="https://cloud.blackbox.ai/api/widget-loader"
+          data-widget-id="wdg_kGKrRkd1-9dn"
+        />
+      </head>
       <body className={`${geist.variable} ${geistMono.variable} font-sans antialiased`}>
         {children}
         <Toaster position="top-center" richColors closeButton />

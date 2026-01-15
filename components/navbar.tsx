@@ -4,6 +4,7 @@ import { useOnboardingStore } from "@/lib/store"
 import { Button } from "@/components/ui/button"
 import { motion } from "framer-motion"
 import { ChevronLeft, Eye } from "lucide-react"
+import FeedbackButton from "@/components/feedback-button"
 
 interface NavbarProps {
   showBack?: boolean
@@ -98,6 +99,7 @@ export default function Navbar({ showBack = true, title = "Link Stack", onBack }
               <span className="sm:hidden">View</span>
             </Button>
           )}
+          <FeedbackButton />
         </div>
       </div>
     </motion.nav>
