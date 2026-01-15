@@ -71,13 +71,6 @@ export default function LandingPage() {
             >
               Get Started Free
             </Button>
-            <Button
-              size="lg"
-              className="w-full sm:w-auto bg-gradient-to-r from-purple-600 to-purple-700 hover:from-purple-700 hover:to-purple-800 text-white px-8 sm:px-10 py-6 text-base sm:text-lg rounded-lg font-semibold shadow-lg"
-              onClick={() => setStage("onboarding")}
-            >
-              Get Started Free
-            </Button>
           </motion.div>
 
           <p className="text-xs sm:text-sm text-muted-foreground mt-6">No credit card required. Free forever.</p>
